@@ -178,7 +178,7 @@ Detects faces and estimates facial expressions using a laptop camera, with resul
 
 [View Project →](https://github.com/Rakeshchzya/ESP32-Project)
 
-### 04. 🐍 Python Laboratory Experiments
+### 02. 🐍 Python Laboratory Experiments
 
 A collection of 10 Python lab experiments covering programming fundamentals, data structures, CSV handling and data analysis.
 
@@ -189,7 +189,7 @@ A collection of 10 Python lab experiments covering programming fundamentals, dat
 
 [View Project →](https://github.com/Rakeshchzya/PYTHON-LEARN)
 
-### 05. 💧 Arduino Water Level Indicator
+### 03. 💧 Arduino Water Level Indicator
 
 Monitors water level using sensors and LED indicators.
 
@@ -198,13 +198,13 @@ Monitors water level using sensors and LED indicators.
 - Sensor readings, analog input processing and threshold-based detection
 - Hardware troubleshooting
 
-### 06. 💡 Smart Dustbin Prototype
+### 04. 💡 Smart Dustbin Prototype
 
 An Arduino-based prototype for sensor-controlled waste-bin automation.
 
 **Technologies:** Arduino, Sensors, Embedded Systems
 
-### 07. 🧩 LeetCode Problem Solutions
+### 05. 🧩 LeetCode Problem Solutions
 
 C++ solutions written while practicing problems and improving algorithmic thinking.
 
@@ -212,7 +212,7 @@ C++ solutions written while practicing problems and improving algorithmic thinki
 
 [View Project →](https://github.com/Rakeshchzya/LeetCode-Solutions)
 
-### 08. 🎮 Tic-Tac-Toe Game
+### 06. 🎮 Tic-Tac-Toe Game
 
 A two-player implementation of the classic Tic-Tac-Toe game.
 
