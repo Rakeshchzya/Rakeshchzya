@@ -30,10 +30,10 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/rakesh-kumar-chaurasiya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:rakeshchaurasiya097@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/Rakeshchzya"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://leetcode.com/u/YOUR-LEETCODE-ID"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://leetcode.com/u/Rakeshchzya01"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
 <br><br>
 
@@ -54,7 +54,7 @@
 
 Hello! I'm **Rakesh Kumar Chaurasiya**, a Computer Science Engineering student at **Chennai Institute of Technology, India**.
 
-My journey into technology started with an academic background in Biology, but my curiosity about programming, computers, and emerging technologies pulled me into Computer Science. I believe in **learning by building, experimenting, and continuously improving.**
+My journey into technology started with an academic background in Computer Science, and my curiosity about programming, computers, and emerging technologies pulled me into Computer Science. I believe in **learning by building, experimenting, and continuously improving.**
 
 - 🎓 **B.E. CSE** student (batch 2026 – 2030) at **Chennai Institute of Technology**
 - 💡 I enjoy solving problems with code and building things that mix **software + hardware**
@@ -70,7 +70,7 @@ My journey into technology started with an academic background in Biology, but m
 ## 📅 My Journey & Roadmap
 
 ### 🎓 2025 — Academic Foundation
-- Completed Grade 12 in Biology at St. Xavier's College, Maitighar, Kathmandu, Nepal
+- Completed Grade 12 in Computer Science from Alpine Secondary Scholl, Birgunj, Nepal
 - Started exploring technology and programming, and decided to pursue Computer Science Engineering
 
 ### 💻 2026 — Beginning My Engineering Journey
@@ -178,16 +178,7 @@ Detects faces and estimates facial expressions using a laptop camera, with resul
 
 [View Project →](https://github.com/Rakeshchzya/ESP32-Project)
 
-### 02. 🎙️ J.A.R.V.I.S — Python Personal Assistant
-
-A Python-based personal assistant with a command-driven interface for performing basic tasks.
-
-**Technologies:** Python
-
-- Functions and modular programming, command processing
-- Building interactive command-line applications
-
-### 03. 🐍 Python Laboratory Experiments
+### 04. 🐍 Python Laboratory Experiments
 
 A collection of 10 Python lab experiments covering programming fundamentals, data structures, CSV handling and data analysis.
 
@@ -198,7 +189,7 @@ A collection of 10 Python lab experiments covering programming fundamentals, dat
 
 [View Project →](https://github.com/Rakeshchzya/PYTHON-LEARN)
 
-### 04. 💧 Arduino Water Level Indicator
+### 05. 💧 Arduino Water Level Indicator
 
 Monitors water level using sensors and LED indicators.
 
@@ -207,13 +198,13 @@ Monitors water level using sensors and LED indicators.
 - Sensor readings, analog input processing and threshold-based detection
 - Hardware troubleshooting
 
-### 05. 💡 Smart Dustbin Prototype
+### 06. 💡 Smart Dustbin Prototype
 
 An Arduino-based prototype for sensor-controlled waste-bin automation.
 
 **Technologies:** Arduino, Sensors, Embedded Systems
 
-### 06. 🧩 LeetCode Problem Solutions
+### 07. 🧩 LeetCode Problem Solutions
 
 C++ solutions written while practicing problems and improving algorithmic thinking.
 
@@ -221,7 +212,7 @@ C++ solutions written while practicing problems and improving algorithmic thinki
 
 [View Project →](https://github.com/Rakeshchzya/LeetCode-Solutions)
 
-### 07. 🎮 Tic-Tac-Toe Game
+### 08. 🎮 Tic-Tac-Toe Game
 
 A two-player implementation of the classic Tic-Tac-Toe game.
 
