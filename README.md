@@ -30,10 +30,10 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/rakesh-kumar-chaurasiya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:rakeshchaurasiya097@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/Rakeshchzya"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://leetcode.com/u/Rakeshchzya1"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://leetcode.com/u/YOUR-LEETCODE-ID"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
 <br><br>
 
@@ -52,6 +52,10 @@
 
 ## 👨‍💻 About Me
 
+Hello! I'm **Rakesh Kumar Chaurasiya**, a Computer Science Engineering student at **Chennai Institute of Technology, India**.
+
+My journey into technology started with an academic background in Biology, but my curiosity about programming, computers, and emerging technologies pulled me into Computer Science. I believe in **learning by building, experimenting, and continuously improving.**
+
 - 🎓 **B.E. CSE** student (batch 2026 – 2030) at **Chennai Institute of Technology**
 - 💡 I enjoy solving problems with code and building things that mix **software + hardware**
 - 🧠 Strengthening my **Data Structures & Algorithms** by solving problems on LeetCode in C++
@@ -60,6 +64,39 @@
 - 🌱 Currently learning: **DSA, Object Oriented Programming, IoT, and Python**
 - 🎮 Hobbies: coding, solving LeetCode problems, building electronics / IoT projects, and exploring new tech
 - 📫 **Always ready for internships**, projects, and collaboration
+
+---
+
+## 📅 My Journey & Roadmap
+
+### 🎓 2025 — Academic Foundation
+- Completed Grade 12 in Biology at St. Xavier's College, Maitighar, Kathmandu, Nepal
+- Started exploring technology and programming, and decided to pursue Computer Science Engineering
+
+### 💻 2026 — Beginning My Engineering Journey
+- Started B.E. Computer Science Engineering at Chennai Institute of Technology
+- Strengthening programming fundamentals with **C++** and learning **Python**
+- Explored Git, GitHub and version control
+- Started solving problems on LeetCode
+- Completed Python lab experiments on data structures and data analysis
+- Started exploring AI, computer vision and embedded systems
+
+**Focus:** building a strong foundation in programming and practical technical skills.
+
+### 🚀 2027 — Planned Goals
+- Strengthen Data Structures and Algorithms
+- Advance C++ and Object-Oriented Programming
+- Build more complete applications, and explore full-stack and backend development
+- Integrate AI into practical applications
+- Publish more independent projects with better testing and documentation
+
+### 🌟 2028 & Beyond — Long-Term Vision
+- Become a highly skilled software engineer
+- Explore game development and interactive software
+- Contribute to open-source projects
+- Work towards opportunities at a leading company
+
+*This timeline shows my goals and plans, not milestones that are already completed.*
 
 ---
 
@@ -75,9 +112,22 @@
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" /><br><br>
 
 **Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" /><br><br>
+
+**Libraries & Frameworks**<br>
+<img src="https://skillicons.dev/icons?i=opencv,flask,numpy,pandas" />
 
 </div>
+
+| Area | Current Focus |
+|---|---|
+| Programming | C++, Python |
+| Computer Science | OOP, DSA, Problem Solving |
+| Data Analysis | NumPy, Pandas, Matplotlib |
+| Artificial Intelligence | DeepFace, Computer Vision |
+| Web Development | HTML, CSS, Flask |
+| Embedded Systems | Arduino, ESP32 |
+| Development Tools | VS Code, Git, GitHub |
 
 ---
 
@@ -114,6 +164,100 @@
 
 ---
 
+## 💡 Project Experience
+
+### 01. 🤖 ESP32 AI Facial Expression Detection
+
+Detects faces and estimates facial expressions using a laptop camera, with results shown on a web dashboard.
+
+**Technologies:** Python, OpenCV, DeepFace, Flask, ESP32
+
+- Real-time face detection and facial expression analysis
+- Responsive web-based monitoring dashboard
+- Planned ESP32 hardware and LED integration
+
+[View Project →](https://github.com/Rakeshchzya/ESP32-Project)
+
+### 02. 🎙️ J.A.R.V.I.S — Python Personal Assistant
+
+A Python-based personal assistant with a command-driven interface for performing basic tasks.
+
+**Technologies:** Python
+
+- Functions and modular programming, command processing
+- Building interactive command-line applications
+
+### 03. 🐍 Python Laboratory Experiments
+
+A collection of 10 Python lab experiments covering programming fundamentals, data structures, CSV handling and data analysis.
+
+**Technologies:** Python, NumPy, Pandas, Matplotlib
+
+- File handling and CSV operations
+- Numerical computing, data manipulation and visualization
+
+[View Project →](https://github.com/Rakeshchzya/PYTHON-LEARN)
+
+### 04. 💧 Arduino Water Level Indicator
+
+Monitors water level using sensors and LED indicators.
+
+**Technologies:** Arduino, Sensors, Embedded C/C++
+
+- Sensor readings, analog input processing and threshold-based detection
+- Hardware troubleshooting
+
+### 05. 💡 Smart Dustbin Prototype
+
+An Arduino-based prototype for sensor-controlled waste-bin automation.
+
+**Technologies:** Arduino, Sensors, Embedded Systems
+
+### 06. 🧩 LeetCode Problem Solutions
+
+C++ solutions written while practicing problems and improving algorithmic thinking.
+
+**Focus areas:** arrays and strings, two pointers, hash maps, searching and sorting
+
+[View Project →](https://github.com/Rakeshchzya/LeetCode-Solutions)
+
+### 07. 🎮 Tic-Tac-Toe Game
+
+A two-player implementation of the classic Tic-Tac-Toe game.
+
+[View Project →](https://github.com/Rakeshchzya/Tic-tac-game)
+
+---
+
+## 🧠 Currently Learning
+
+```text
+Computer Science
+│
+├── C++ Programming
+│   ├── Object-Oriented Programming
+│   ├── STL
+│   └── Problem Solving
+│
+├── Data Structures & Algorithms
+│   ├── Arrays and Strings
+│   ├── Two Pointers
+│   ├── Hash Maps
+│   └── Searching and Sorting
+│
+├── Python Development
+│   ├── Python Fundamentals
+│   ├── Data Analysis
+│   └── Automation
+│
+└── Artificial Intelligence
+    ├── Computer Vision
+    ├── AI Applications
+    └── Practical AI Projects
+```
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -145,12 +289,36 @@
 
 ---
 
+## 💻 My Developer Philosophy
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    string mindset = "Never Stop Learning";
+    string goal = "Become a Skilled Software Engineer";
+
+    // my daily loop
+    for (int day = 1; day <= 365; day++) {
+        cout << "Day " << day << ": learn, build, improve." << endl;
+    }
+
+    cout << "Mindset: " << mindset << endl;
+    cout << "Goal: " << goal << endl;
+    return 0;
+}
+```
+
+---
+
 ## 🤝 Let's Connect
 
 I'm always happy to talk about code, projects, and opportunities. Feel free to reach out!
 
 <div align="center">
 
+<b>Learn. Build. Experiment. Repeat.</b><br>
 <i>⭐ If you like my work, consider giving my repositories a star!</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" alt="footer" />
