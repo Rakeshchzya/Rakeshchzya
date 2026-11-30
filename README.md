@@ -70,7 +70,7 @@ My journey into technology started with an academic background in Computer Scien
 ## 📅 My Journey & Roadmap
 
 ### 🎓 2025 — Academic Foundation
-- Completed Grade 12 in Computer Science from Alpine Secondary Scholl, Birgunj, Nepal
+- Completed Grade 12 in Computer Science from Alpine Secondary School, Birgunj, Nepal
 - Started exploring technology and programming, and decided to pursue Computer Science Engineering
 
 ### 💻 2026 — Beginning My Engineering Journey
